@@ -1,6 +1,6 @@
-# YN 企业模板生成
+# PPTreuseskill
 
-基于 PPTX 母版精确复用布局、风格、字体、配色，生成新的可编辑 PowerPoint 文件。
+复用 PPT 母版，基于企业 PPTX 模板精确复用布局、风格、字体、配色，生成新的可编辑 PowerPoint 文件。
 
 ## 快速开始
 
@@ -44,6 +44,3 @@ python volc_image_gen.py "抽象科技背景，深蓝色渐变，适合PPT封面
 
 建议单套 PPT 最多生成 5 张图片以控制成本。
 
-## 许可证
-
-MIT
