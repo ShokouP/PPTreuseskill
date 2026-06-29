@@ -1,0 +1,69 @@
+{
+  "title": "新演示文稿",
+  "pages": [
+    {
+      "source_index": 1,
+      "role": "cover",
+      "content": [
+        {"slot": "cover_title", "value": "企业数字化转型"}
+      ]
+    },
+    {
+      "source_index": 2,
+      "role": "objectives",
+      "content": [
+        {"slot": "page_title", "value": "核心目标"},
+        {"slot": "objective_header", "value": "核心目标"},
+        {"slot": "objective_subtitle", "value": "CORE OBJECTIVES"},
+        {"slot": "objective_text_1", "value": "提升运营效率 30%"},
+        {"slot": "objective_text_2", "value": "降低人工成本"},
+        {"slot": "objective_text_3", "value": "数据驱动决策"},
+        {"slot": "objective_text_4", "value": "构建数字中台"}
+      ]
+    },
+    {
+      "source_index": 3,
+      "role": "contents",
+      "content": [
+        {"slot": "contents_en", "value": "CONTENTS"},
+        {"slot": "contents_cn", "value": "目录"},
+        {"slot": "chapter_title_1", "value": "行业背景"},
+        {"slot": "chapter_title_2", "value": "解决方案"},
+        {"slot": "chapter_title_3", "value": "实施路径"},
+        {"slot": "chapter_title_4", "value": "预期收益"}
+      ]
+    },
+    {
+      "source_index": 4,
+      "role": "chapter_divider",
+      "content": [
+        {"slot": "chapter_label", "value": "第一章"},
+        {"slot": "chapter_title", "value": "行业背景"}
+      ]
+    },
+    {
+      "source_index": 5,
+      "role": "content_title",
+      "content": [
+        {"slot": "section_title", "value": "1.1 传统制造业面临的挑战"}
+      ]
+    },
+    {
+      "source_index": 6,
+      "role": "content_visual",
+      "content": [
+        {"slot": "background_image", "value": "cover_bg.png"},
+        {"slot": "visual_title_line1", "value": "数据赋能"},
+        {"slot": "visual_title_line2", "value": "智能制造"}
+      ]
+    },
+    {
+      "source_index": 7,
+      "role": "closing",
+      "content": [
+        {"slot": "closing_word1", "value": "感谢"},
+        {"slot": "closing_word2", "value": "聆听"}
+      ]
+    }
+  ]
+}
